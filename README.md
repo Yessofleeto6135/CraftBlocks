@@ -30,6 +30,8 @@ CraftBlocks is a voxel sandbox adventure where you can shape your own world, gat
 - 🔊 **Sound & visuals** — 3D WebGL visuals and WebAudio sound
 - ⚙️ **Settings & help** — In-game settings, how-to-play, and credits
 
+### Play Web ###
+https://craftblocks.edgeone.dev
 
 
 ### Installation ###
